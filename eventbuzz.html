@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="eventbuzz.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>EventBuzz</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">EventBuzz</div>
+            <ul>
+            <li><a href="#home">Home</a></li>            
+            <li><a href="#events">Events</a></li>            
+            <li><a href="#about">About</a></li>            
+            <li><a href="#join">Join Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="home" class="home">
+        <div class="home-text"> 
+            <h1>🎊Welcome to EventBuzz🎊</h1>
+            <p>The best concerts, festivals and entertainment events in one place</p>
+        </div>
+    </section>
+
+    <section id="events">
+        <h1 class="event-text" id="event-h1">The most unforgettable moments begin here</h1> 
+        <p class="event-text" id="event-p">New event new story</p>
+        <div class="slide">
+            <div class="allcards">
+                <div class="card active">
+                    <img src="summer festifal.jpg">
+                    <div class="info">
+                        <h2>Summer Festival</h2>
+                        <div class="info-in">
+                            Enjoy live music, food zones and an unforgettable open-air summer vibe.
+                            <br>
+                            Date📆: 15 July 2026 <br>
+                            Location📍: Seaside Park, Baku <br>
+                            Price: 25$ <br>
+                            <button><a href="#join">Get Ticket</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="mask party.webp">
+                    <div class="info">
+                        <h2>Mask Party Night</h2>
+                        <div class="info-in">
+                            A night of elegance, secrets and unforgettable masked experiences.
+                            <br>
+                            Date📆: 22 August 2026 <br>
+                            Location📍: Hilton Ballroom, Baku <br>
+                            Price: 25$ <br>
+                            <button><a href="#join">Get Ticket</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="dj night.jpg">
+                    <div class="info">
+                        <h2>DJ Night Experience</h2>
+                        <div class="info-in">
+                            Powerful beats and neon lights experience <br>
+                            Date📆: 18 June 2026 <br>
+                            Location📍: Old City Cafe <br>
+                            Price: 15$ <br>
+                            <button><a href="#join">Get Ticket</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="magic show.jpg">
+                    <div class="info">
+                        <h2>Magic Show Live</h2> 
+                        <div class="info-in">
+                            Experience mind-blowing illusions and live stage magic.
+                            <br>
+                            Date📆: 10 June 2026 <br>
+                            Location📍: Puppet Theatre Hall <br>
+                            Price: 25$ <br>
+                            <button><a href="#join">Get Ticket</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="opera.jpg">
+                    <div class="info">
+                        <h2>Opera Night</h2>
+                        <div class="info-in">
+                            An elegant evening with world-class opera performances.
+                            <br>
+                            Date📆: 28 May 2026 <br>
+                            Location📍: State Opera House <br>
+                            Price: 20$ <br>
+                            <button><a href="#join">Get Ticket</a></button>
+                        </div>    
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="rock concert.jpg">
+                    <div class="info">
+                        <h2>Rock Concert Live</h2>
+                        <div class="info-in">
+                            High energy live rock music with powerful performances.
+                            <br>
+                            Date📆: 14 August 2026 <br>
+                            Location📍: Open Air Stage <br>
+                            Price: 25$ <br>
+                            <button><a href="#join">Get Ticket</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="festifal.jpg">
+                    <div class="info">
+                        <div></div>
+                        <h2>Global Festival Experience</h2>
+                        <div class="info-in">
+                            A celebration of culture, music and people from around the world.
+                            <br>
+                            Date📆: 1 August 2026 <br>
+                            Location📍: City Center Square <br>
+                            Price: 40$ <br>
+                            <button><a href="#join">Get Ticket</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="stand up.jpg">
+                    <div class="info">
+                        <h2>Stand-up Comedy Night</h2>
+                        <div class="info-in">
+                            Laugh out loud with the best stand-up comedians in town.
+                            <br>
+                            Date📆: 12 June 2026 <br>
+                            Location📍: Comedy Club Baku <br>
+                            Price: 20$ <br>
+                            <button><a href="#join">Get Ticket</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="musical theater.jpg">
+                    <div class="info">
+                        <h2>Musical Theatre</h2>
+                        <div class="info-in">
+                            A perfect blend of music, acting and storytelling on stage.
+                            <br>
+                            Date📆: 3 July 2026 <br>
+                            Location📍: Drama Theatre <br>
+                            Price: 25$ <br>
+                            <button><a href="#join">Get Ticket</a></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="category-buttons">
+
+            <button class="category" onclick="goPage('EventBuzz.html')">
+                <i class="fa-solid fa-layer-group"></i><p>All</p>
+            </button>
+
+            <button class="category"  onclick="goPage('music.html')">
+                <i class="fa-solid fa-music"></i><p>Music</p>
+            </button>
+
+            <button class="category" onclick="goPage('party.html')">
+                <i class="fa-solid fa-mask"></i><p>Party</p>
+            </button>
+            
+            <button class="category" onclick="goPage('theatre.html')">
+                <i class="fa-solid fa-masks-theater"></i><p>Theatre</p> 
+            </button>
+            
+            <button class="category" onclick="goPage('festifal.html')">
+                <i class="fa-solid fa-star"></i><p>Festival</p>
+            </button>
+            
+            <button class="category" onclick="goPage('entertaintment.html')">
+                <i class="fa-solid fa-wand-magic-sparkles"></i><p>Entertainment</p>
+            </button>
+            
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about">
+            <h1 class="title">About us</h1>
+            <p class="aboutUs">Discover the best events, connect with the energy 
+            and enjoy unforgettable moments — all in one place. <br><br><br><br>
+            What People Are Saying</p>
+        </div>
+        <div class="review-img">
+            <img src="review 1.png" class="review">
+            <img src="review 2.png" class="review">
+            <img src="review 3.png" class="review">
+        </div>
+    </section>
+
+    <section id="join">
+        <h1 class="join-h1">Join us to get tickets</h1>
+        <div class="form">
+            <form action="" id="joinform">
+                <label for="name">Full name</label><br>
+                <input type="text" id="name" placeholder="Enter your name">
+                <br><br>
+                <label for="email">Email address</label><br>
+                <input type="email" id="email" placeholder="Enter email address" required>
+                <br><br>
+                <label for="Password">Password</label><br>
+                <input type="password" id="password" placeholder="Enter password" required>
+                <br><br>
+                <label for="number">Phone number</label><br>
+                <input type="number" placeholder="Enter phone number" required>
+                <br><br><br>
+                <select name="" id="">
+                    <option disabled selected>Select event</option>
+                    <option>Summer Festival 2026</option>
+                    <option>Mask Party Night</option>
+                    <option>DJ Night Experience</option>
+                    <option>Magic Show Live</option>
+                    <option>Opera Night</option>
+                    <option>Rock Concert Live</option>
+                    <option>Global Festival Experience</option>
+                    <option>Stand-up Comedy Night</option>
+                    <option>Musical Theater</option>
+                </select>
+                <button type="submit" id="submit">Get Ticket</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="contant">
+        <footer>
+            <h1>Let's Connect</h1>
+            <p>Have questions or ideas? We'd love to hear from you.</p>
+            <div class="contact-div">
+                <i class="fa-brands fa-instagram"></i> Instagram: EventBuzz.offical <br><br>
+                <i class="fa-brands fa-tiktok"></i> TikTok: EventBuzz.events <br><br>
+                <i class="fa-solid fa-at"></i> hello@EventBuzz.com <br><br>
+                <i class="fa-brands fa-whatsapp"></i> +00 09 428 26 81
+            </div>
+            <br>
+            <p>Working Hours: 10:00 - 20:00</p>
+            <p>Response Time: Within 24 hours</p>
+        </footer>
+    </section>
+    <script src="eventbuzz.js"></script>
+</body>
+</html>

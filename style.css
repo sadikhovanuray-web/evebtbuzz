@@ -1,0 +1,78 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(rgb(0, 195, 255, 0.6), rgb(158, 0, 198, 0.6), rgb(255, 140, 188, 0.6));
+
+}
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    position: relative;
+    z-index: 10;
+    top: 0px;
+    left: 0px;
+    height: 100px;
+    width: 100%;
+    background: linear-gradient(45deg, rgb(0, 195, 255), rgb(158, 0, 198), rgb(255, 140, 188));
+}
+h1{
+    margin: 20px;
+    padding-left: 30px;
+    color: white;
+    text-shadow: 5px 5px 10px black ;
+}
+
+.logo{
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color: aliceblue;
+    position: relative;
+    top: 30%;
+}
+.card{
+    display: flex;
+    width: 1400px;
+    margin: 20px;
+    border-color:  rgb(158, 0, 198, 0.2);
+    border-style: groove;
+    border-width: 10px;
+    background-color: rgba(245, 245, 245, 0.508);
+}
+.info{
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bolder;
+    color: white;
+    text-shadow: 5px 5px 10px black ;
+}
+img{
+    padding: 20px;
+    width: 400px;
+    height: 350px;
+}
+button{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    background: linear-gradient(135deg, rgb(0, 195, 255), rgb(158, 0, 198), rgb(255, 140, 188));
+    color: rgb(240, 248, 255);
+    margin-top: 90px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 7px black;
+}
+button:hover{
+    box-shadow: none;
+}
+footer{
+    background: linear-gradient(45deg, rgb(0, 195, 255), rgb(158, 0, 198), rgb(255, 140, 188));
+    color: aliceblue;
+    padding: 20px;
+    padding-left: 50px;
+}
